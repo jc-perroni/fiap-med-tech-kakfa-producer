@@ -24,6 +24,9 @@ public class NotificationMessage {
     @NotBlank
     private String clientName;
 
+    @NotBlank
+    private String clientPhoneNumber;
+
     @NotNull
     @JsonFormat(pattern = "yyyy-MM-dd")
     private LocalDate appointmentDate;
